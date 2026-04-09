@@ -1,0 +1,33 @@
+.wp-block-edupress-assignment-card {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 16px;
+	padding: 24px;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.wp-block-edupress-assignment-card .edupress-assignment-card__label {
+	margin: 0 0 8px;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #14b8a6;
+}
+
+.wp-block-edupress-assignment-card .edupress-assignment-card__title {
+	margin: 0 0 12px;
+	font-size: 24px;
+	line-height: 1.25;
+}
+
+.wp-block-edupress-assignment-card .edupress-assignment-card__deadline,
+.wp-block-edupress-assignment-card .edupress-assignment-card__status {
+	margin: 0 0 6px;
+	color: #334155;
+}
+
+.wp-block-edupress-assignment-card .edupress-assignment-card__deadline-value,
+.wp-block-edupress-assignment-card .edupress-assignment-card__status-value {
+	font-weight: 600;
+}

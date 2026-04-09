@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "edupress/assignment-card",
+	"version": "0.1.0",
+	"title": "Assignment Card",
+	"category": "widgets",
+	"icon": "clipboard",
+	"description": "Display assignment title, deadline, and status in a styled card.",
+	"example": {},
+	"attributes": {
+		"assignmentTitle": {
+			"type": "string",
+			"source": "html",
+			"selector": ".edupress-assignment-card__title",
+			"default": "Mathematics Assignment"
+		},
+		"deadline": {
+			"type": "string",
+			"source": "html",
+			"selector": ".edupress-assignment-card__deadline-value",
+			"default": "20 April 2026"
+		},
+		"status": {
+			"type": "string",
+			"source": "html",
+			"selector": ".edupress-assignment-card__status-value",
+			"default": "Open"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"textdomain": "edupress-blocks",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css"
+}
